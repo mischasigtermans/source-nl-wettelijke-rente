@@ -1,0 +1,23 @@
+Checkable Law source template
+Copyright 2026 The Checkable Law contributors
+
+The code is under the Apache License, Version 2.0, in LICENSE: rust/ except
+rust/README.md, reader.conf, .github/workflows/, facts.json,
+cases.json, outline.json, .gitignore and .gitattributes. So are the runnable
+examples, the code blocks marked sh in README.md and rust/README.md. Lines
+quoted from a file listed here keep that file's licence.
+
+The documentation is under Creative Commons Attribution 4.0 International
+(CC BY 4.0), in LICENSE-docs.txt: the rest of README.md and rust/README.md,
+CONTRIBUTORS.md and inputs/PROVENANCE.md.
+
+LICENSE and LICENSE-docs.txt are the licences' own texts, unchanged.
+
+This repository is source-nl-wettelijke-rente, made from that template at
+commit 11c0c8c. These files were changed for it: README.md, CONTRIBUTORS.md,
+NOTICE, reader.conf, facts.json, cases.json, outline.json,
+.github/workflows/ci.yml and everything in inputs/. The folder python/ was
+removed.
+
+The files in inputs/BWBR0047640/ and inputs/staatsblad/ come unchanged from
+the Dutch government. inputs/PROVENANCE.md says where from and on what terms.

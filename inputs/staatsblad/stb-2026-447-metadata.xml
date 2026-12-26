@@ -1,0 +1,21 @@
+<metadata_gegevens>
+<metadata name="DC.source" scheme="" content="Gelet op artikel 120, eerste lid, van Boek 6 van het Burgerlijk Wetboek;" />
+<metadata name="DC.title" scheme="" content="Besluit van 7 december 2026 tot wijziging van het Besluit van 15 december 2022 tot vaststelling wettelijke rente (aanpassing wettelijke rente) [KetenID WGK028778]" />
+<metadata name="OVERHEIDop.adviesRvS" scheme="" content="W16.26.00372/II" />
+<metadata name="OVERHEIDop.configuratie" scheme="" content="https://repository.officiele-overheidspublicaties.nl/MasterConfiguraties/MC-OEP-StbAMvB-Web/1.25/xml/MC-OEP-StbAMvB-Web.xml" />
+<metadata name="OVERHEIDop.doctype" scheme="" content="Officiële Publicaties, versie 1.1" />
+<metadata name="OVERHEIDop.publicationIssue" scheme="" content="447" />
+<metadata name="OVERHEIDop.publicationName" scheme="" content="Staatsblad" />
+<metadata name="DCTERMS.language" scheme="DCTERMS.RFC4646" content="nl" />
+<metadata name="DCTERMS.available" scheme="DCTERMS.W3CDTF" content="2026-12-10" />
+<metadata name="DCTERMS.issued" scheme="DCTERMS.W3CDTF" content="2026-12-10" />
+<metadata name="OVERHEIDop.datumOndertekening" scheme="DCTERMS.W3CDTF" content="2026-12-07" />
+<metadata name="OVERHEIDop.jaargang" scheme="DCTERMS.W3CDTF" content="2026" />
+<metadata name="DC.type" scheme="OVERHEID.Informatietype" content="officiële publicatie" />
+<metadata name="DC.creator" scheme="OVERHEID.Ministerie" content="Ministerie van Justitie en Veiligheid" />
+<metadata name="DCTERMS.publisher" scheme="OVERHEID.Ministerie" content="Ministerie van Justitie en Veiligheid" />
+<metadata name="OVERHEID.organisationType" scheme="OVERHEID.Organisatietype" content="ministerie" />
+<metadata name="OVERHEID.category" scheme="OVERHEID.TaxonomieBeleidsagenda" content="Economie | Overige economische sectoren" />
+<metadata name="DC.type" scheme="OVERHEIDop.Staatsblad" content="AMvB" />
+<metadata name="DC.identifier" scheme="OVERHEIDop.StbID" content="stb-2026-447" />
+</metadata_gegevens>
