@@ -3,8 +3,9 @@ Made from the Checkable Law source template, commit 11c0c8c
 Copyright 2026 The Checkable Law contributors
 
 These files are under the Apache License, Version 2.0, in LICENSE:
-Source.toml, Source.lock, tests/cases.toml, inputs/retrieval.toml, .gitignore
-and .gitattributes. So are the code blocks marked sh in README.md.
+Source.toml, Source.lock, tests/cases.toml, inputs/retrieval.toml,
+.github/workflows/source-check.yml, .gitignore and .gitattributes. So are the
+code blocks marked sh in README.md.
 
 The documentation is under Creative Commons Attribution 4.0 International
 (CC BY 4.0), in LICENSE-docs.txt: the rest of README.md, CONTRIBUTORS.md and
@@ -14,9 +15,9 @@ LICENSE and LICENSE-docs.txt are the licences' own texts, unchanged.
 
 These files of the template were changed for this Source: README.md,
 CONTRIBUTORS.md, NOTICE, .gitignore, .gitattributes and everything in inputs/.
-Source.toml and tests/cases.toml replace reader.conf, facts.json and cases.json.
-outline.json and the folders python/, rust/ and .github/ were removed, and
-Source.lock was added.
+Source.toml and tests/cases.toml replace reader.conf, facts.json and cases.json,
+and .github/workflows/source-check.yml replaces ci.yml. outline.json and the
+folders python/ and rust/ were removed, and Source.lock was added.
 
 The files in inputs/BWBR0047640/ and inputs/staatsblad/ come unchanged from
 the Dutch government. inputs/PROVENANCE.md says where from and on what terms.

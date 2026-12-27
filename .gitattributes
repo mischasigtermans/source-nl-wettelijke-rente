@@ -2,3 +2,4 @@
 inputs/** -text
 *.toml -text
 /Source.lock -text
+/.github/workflows/source-check.yml -text

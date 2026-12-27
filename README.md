@@ -4,7 +4,7 @@ Een historische test-Source voor [Checkable Law](https://github.com/checkablelaw
 
 - Gemaakt met de [Checkable Law source template](https://github.com/checkablelaw/source-template)
 - Te testen en te bouwen met de [Checkable Law CLI](https://github.com/checkablelaw/cli), `check`
-- Nog zonder de officiële controle op GitHub: die workflow wordt toegevoegd zodra er een goedgekeurde versie van is
+- [Resultaten van de officiële controle](https://github.com/mischasigtermans/source-nl-wettelijke-rente/actions/workflows/source-check.yml) op GitHub
 
 Dit is geen bron voor de actuele rente. Voor elke dag buiten die periode geeft de Source geen tekst, maar `outside_coverage`. Niemand heeft de antwoorden onafhankelijk beoordeeld.
 
@@ -34,7 +34,7 @@ check source test
 check source build
 ```
 
-`<releasemap>` is een map met een release van de core. `install` neemt daaruit precies de versie die in `Source.lock` staat en controleert de controlesom. Daarna werken `test` en `build` zonder die map en zonder netwerk. `build` zet het pakket in `package/`, en die map moet leeg zijn of nog niet bestaan. Het pakket heet `wettelijke-rente`, met jurisdictie `nl`.
+`<releasemap>` is de uitgepakte map van een release van de core. Voor de huidige `Source.lock` is dat `source-core-0.19.0.tar.gz` van [release v0.19.0](https://github.com/checkablelaw/source-template/releases/tag/v0.19.0). Die lock noemt alleen programma's voor Linux, dus op een Mac stopt `install`. `install` neemt uit de map precies de versie die in `Source.lock` staat en controleert de controlesom. Daarna werken `test` en `build` zonder die map en zonder netwerk. `build` zet het pakket in `package/`, en die map moet leeg zijn of nog niet bestaan. Het pakket heet `wettelijke-rente`, met jurisdictie `nl`.
 
 ## De core bijwerken
 
