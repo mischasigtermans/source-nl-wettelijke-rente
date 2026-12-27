@@ -56,6 +56,7 @@ from = "metadata/datum_inwerkingtreding"
 until = "metadata/einddatum"
 file = "manifestation/item/@label"
 sha512 = "manifestation/metadata/hashcode"
+withdrawn = { at = "manifestation/item/@_deleted", yes = ["true"], no = ["false"] }
 other = "any"
 
 [[works]]
