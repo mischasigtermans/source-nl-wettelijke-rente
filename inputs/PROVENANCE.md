@@ -1,10 +1,10 @@
 # Herkomst van de bestanden
 
-Opgehaald op 26 december 2026, ongewijzigd. Adressen, tijden en SHA-256 staan in `RETRIEVAL.tsv`.
+Opgehaald op 26 december 2026, ongewijzigd. Adressen, tijden en SHA-256 staan in `retrieval.toml`.
 
 | Bestand | Wat het is | Gelezen |
 | --- | --- | --- |
-| `BWBR0047640/manifest.xml` | De editielijst van het Basiswettenbestand (BWB), gemaakt op 17 december 2026, met een SHA-512 per bestand | Ja, tegen `facts.json` |
+| `BWBR0047640/manifest.xml` | De editielijst van het Basiswettenbestand (BWB), gemaakt op 17 december 2026, met een SHA-512 per bestand | Ja, tegen `Source.toml` |
 | `BWBR0047640/BWBR0047640_2025-01-01_0.xml` | Geconsolideerde tekst, 1 januari tot en met 31 december 2025 | Ja |
 | `BWBR0047640/BWBR0047640_2026-01-01_0.xml` | Geconsolideerde tekst vanaf 1 januari 2026 | Ja |
 | `staatsblad/stb-2025-438.xml` | Wijzigingsbesluit, uitgegeven 18 december 2025, in werking 1 januari 2026 | Nee, alleen de digest |

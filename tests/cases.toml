@@ -1,0 +1,115 @@
+[[cases]]
+title = "De dag voor de dekking"
+work = "BWBR0047640"
+article = "1"
+as_of = "2024-12-31"
+outcome = "outside_coverage"
+
+[[cases]]
+title = "Eerste dag van de dekking en van de editie 2025"
+work = "BWBR0047640"
+article = "1"
+as_of = "2025-01-01"
+outcome = "found"
+edition = "2025-01-01_0"
+text = '''
+<artikel bwb-ng-variabel-deel="/Artikel1" stam-id="16597893" versie-id="30478632" id="C43701141" label-id="16516364" inwerking="2025-01-01" label="Artikel 1" bron="Stb.2024-395" effect="wijziging" ondertekening_bron="2024-12-10" publicatie_bron="2024-12-12" publicatie_iwt="2024-12-12" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op zes procent per jaar.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2024-395"><publicatiejaar>2024</publicatiejaar><publicatienr>395</publicatienr><uitgiftedatum isodatum="2024-12-12">12-12-2024</uitgiftedatum><ondertekeningsdatum isodatum="2024-12-10">10-12-2024</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2024-395"><publicatiejaar>2024</publicatiejaar><publicatienr>395</publicatienr><uitgiftedatum isodatum="2024-12-12">12-12-2024</uitgiftedatum><ondertekeningsdatum isodatum="2024-12-10">10-12-2024</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2025-01-01">01-01-2025</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0047640&amp;artikel=1&amp;g=2025-01-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0047640&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1&amp;z=2025-01-01&amp;g=2025-01-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1"/></jcis></meta-data></artikel>'''
+start = 4997
+end = 6773
+status = "current"
+
+[[cases]]
+title = "Laatste dag van de editie 2025"
+work = "BWBR0047640"
+article = "1"
+as_of = "2025-12-31"
+outcome = "found"
+edition = "2025-01-01_0"
+text = '''
+<artikel bwb-ng-variabel-deel="/Artikel1" stam-id="16597893" versie-id="30478632" id="C43701141" label-id="16516364" inwerking="2025-01-01" label="Artikel 1" bron="Stb.2024-395" effect="wijziging" ondertekening_bron="2024-12-10" publicatie_bron="2024-12-12" publicatie_iwt="2024-12-12" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op zes procent per jaar.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2024-395"><publicatiejaar>2024</publicatiejaar><publicatienr>395</publicatienr><uitgiftedatum isodatum="2024-12-12">12-12-2024</uitgiftedatum><ondertekeningsdatum isodatum="2024-12-10">10-12-2024</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2024-395"><publicatiejaar>2024</publicatiejaar><publicatienr>395</publicatienr><uitgiftedatum isodatum="2024-12-12">12-12-2024</uitgiftedatum><ondertekeningsdatum isodatum="2024-12-10">10-12-2024</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2025-01-01">01-01-2025</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0047640&amp;artikel=1&amp;g=2025-01-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0047640&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1&amp;z=2025-01-01&amp;g=2025-01-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1"/></jcis></meta-data></artikel>'''
+start = 4997
+end = 6773
+status = "current"
+
+[[cases]]
+title = "Eerste dag van de editie 2026"
+work = "BWBR0047640"
+article = "1"
+as_of = "2026-01-01"
+outcome = "found"
+edition = "2026-01-01_0"
+text = '''
+<artikel bwb-ng-variabel-deel="/Artikel1" stam-id="16597893" versie-id="31206832" id="C44639101" label-id="16516364" inwerking="2026-01-01" label="Artikel 1" bron="Stb.2025-438" effect="wijziging" ondertekening_bron="2025-12-10" publicatie_bron="2025-12-18" publicatie_iwt="2025-12-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op vier procent per jaar.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2025-438"><publicatiejaar>2025</publicatiejaar><publicatienr>438</publicatienr><uitgiftedatum isodatum="2025-12-18">18-12-2025</uitgiftedatum><ondertekeningsdatum isodatum="2025-12-10">10-12-2025</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2025-438"><publicatiejaar>2025</publicatiejaar><publicatienr>438</publicatienr><uitgiftedatum isodatum="2025-12-18">18-12-2025</uitgiftedatum><ondertekeningsdatum isodatum="2025-12-10">10-12-2025</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2026-01-01">01-01-2026</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0047640&amp;artikel=1&amp;g=2026-01-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0047640&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1&amp;z=2026-01-01&amp;g=2026-01-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1"/></jcis></meta-data></artikel>'''
+start = 4997
+end = 6774
+status = "current"
+
+[[cases]]
+title = "Uitgifte van Stb. 2026, 447: de editie 2026 geldt nog"
+work = "BWBR0047640"
+article = "1"
+as_of = "2026-12-10"
+outcome = "found"
+edition = "2026-01-01_0"
+text = '''
+<artikel bwb-ng-variabel-deel="/Artikel1" stam-id="16597893" versie-id="31206832" id="C44639101" label-id="16516364" inwerking="2026-01-01" label="Artikel 1" bron="Stb.2025-438" effect="wijziging" ondertekening_bron="2025-12-10" publicatie_bron="2025-12-18" publicatie_iwt="2025-12-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op vier procent per jaar.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2025-438"><publicatiejaar>2025</publicatiejaar><publicatienr>438</publicatienr><uitgiftedatum isodatum="2025-12-18">18-12-2025</uitgiftedatum><ondertekeningsdatum isodatum="2025-12-10">10-12-2025</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2025-438"><publicatiejaar>2025</publicatiejaar><publicatienr>438</publicatienr><uitgiftedatum isodatum="2025-12-18">18-12-2025</uitgiftedatum><ondertekeningsdatum isodatum="2025-12-10">10-12-2025</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2026-01-01">01-01-2026</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0047640&amp;artikel=1&amp;g=2026-01-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0047640&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1&amp;z=2026-01-01&amp;g=2026-01-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1"/></jcis></meta-data></artikel>'''
+start = 4997
+end = 6774
+status = "current"
+
+[[cases]]
+title = "Laatste dag waarover de lijst van de uitgever iets zegt"
+work = "BWBR0047640"
+article = "1"
+as_of = "2026-12-17"
+outcome = "found"
+edition = "2026-01-01_0"
+text = '''
+<artikel bwb-ng-variabel-deel="/Artikel1" stam-id="16597893" versie-id="31206832" id="C44639101" label-id="16516364" inwerking="2026-01-01" label="Artikel 1" bron="Stb.2025-438" effect="wijziging" ondertekening_bron="2025-12-10" publicatie_bron="2025-12-18" publicatie_iwt="2025-12-18" status="goed">
+  <kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op vier procent per jaar.</al>
+<meta-data><brondata><oorspronkelijk><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2025-438"><publicatiejaar>2025</publicatiejaar><publicatienr>438</publicatienr><uitgiftedatum isodatum="2025-12-18">18-12-2025</uitgiftedatum><ondertekeningsdatum isodatum="2025-12-10">10-12-2025</ondertekeningsdatum></publicatie></oorspronkelijk><inwerkingtreding><publicatie effect="wijziging" soort="Stb" urlidentifier="stb-2025-438"><publicatiejaar>2025</publicatiejaar><publicatienr>438</publicatienr><uitgiftedatum isodatum="2025-12-18">18-12-2025</uitgiftedatum><ondertekeningsdatum isodatum="2025-12-10">10-12-2025</ondertekeningsdatum></publicatie><inwerkingtreding.datum isodatum="2026-01-01">01-01-2026</inwerkingtreding.datum></inwerkingtreding></brondata><jcis><jci versie="1.0" verwijzing="1.0:c:BWBR0047640&amp;artikel=1&amp;g=2026-01-01" onderdeel="artikel=1" korte-verwijzing="1.0:c:BWBR0047640&amp;artikel=1"/><jci versie="1.3" verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1&amp;z=2026-01-01&amp;g=2026-01-01" onderdeel="artikel=1" korte-verwijzing="jci1.3:c:BWBR0047640&amp;artikel=1"/></jcis></meta-data></artikel>'''
+start = 4997
+end = 6774
+status = "current"
+
+[[cases]]
+title = "De dag na de lijst van de uitgever"
+work = "BWBR0047640"
+article = "1"
+as_of = "2026-12-18"
+outcome = "outside_coverage"
+
+[[cases]]
+title = "Ingangsdatum van Stb. 2026, 447: het BWB heeft nog geen editie 2027"
+work = "BWBR0047640"
+article = "1"
+as_of = "2027-01-01"
+outcome = "outside_coverage"

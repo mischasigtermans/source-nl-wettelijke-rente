@@ -1,0 +1,41 @@
+[[files]]
+path = "inputs/BWBR0047640/BWBR0047640_2025-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/2025-01-01_0/xml/BWBR0047640_2025-01-01_0.xml"
+retrieved_at = "2026-12-26T15:06:21Z"
+bytes = 13267
+sha256 = "6746dc30a5289fe44be0ce89eb1965df218bc0fb66ede76312ba13bc4bf39e46"
+
+[[files]]
+path = "inputs/BWBR0047640/BWBR0047640_2026-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/2026-01-01_0/xml/BWBR0047640_2026-01-01_0.xml"
+retrieved_at = "2026-12-26T15:06:21Z"
+bytes = 13268
+sha256 = "f8dc05acd050b48536dfd8bf1a53193a123eca9611432f3f7ec72bdf2146ba48"
+
+[[files]]
+path = "inputs/BWBR0047640/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/manifest.xml"
+retrieved_at = "2026-12-26T15:06:07Z"
+bytes = 4036
+sha256 = "99ed1083163c998f7ef483aa3ca6cf5364f9dc16109488af4c2047843b33e03b"
+
+[[files]]
+path = "inputs/staatsblad/stb-2025-438.xml"
+url = "https://zoek.officielebekendmakingen.nl/stb-2025-438.xml"
+retrieved_at = "2026-12-26T15:06:21Z"
+bytes = 10392
+sha256 = "ef5d4d16a76cc684e105658dbd6f143cda3714b2a4ad29747f2832f4aed930b9"
+
+[[files]]
+path = "inputs/staatsblad/stb-2026-447-metadata.xml"
+url = "https://zoek.officielebekendmakingen.nl/stb-2026-447/metadata.xml"
+retrieved_at = "2026-12-26T15:06:21Z"
+bytes = 2021
+sha256 = "3573bc10ae8c625c9a444eb44743ec4ad3285d370051300f7445cb6338104ce7"
+
+[[files]]
+path = "inputs/staatsblad/stb-2026-447.xml"
+url = "https://zoek.officielebekendmakingen.nl/stb-2026-447.xml"
+retrieved_at = "2026-12-26T15:06:21Z"
+bytes = 7420
+sha256 = "baf22fd7802c2c98772ee0476615babb358689740c2a45c294133d99694a3ddd"

@@ -1,23 +1,22 @@
-Checkable Law source template
+source-nl-wettelijke-rente
+Made from the Checkable Law source template, commit 11c0c8c
 Copyright 2026 The Checkable Law contributors
 
-The code is under the Apache License, Version 2.0, in LICENSE: rust/ except
-rust/README.md, reader.conf, .github/workflows/, facts.json,
-cases.json, outline.json, .gitignore and .gitattributes. So are the runnable
-examples, the code blocks marked sh in README.md and rust/README.md. Lines
-quoted from a file listed here keep that file's licence.
+These files are under the Apache License, Version 2.0, in LICENSE:
+Source.toml, Source.lock, tests/cases.toml, inputs/retrieval.toml, .gitignore
+and .gitattributes. So are the code blocks marked sh in README.md.
 
 The documentation is under Creative Commons Attribution 4.0 International
-(CC BY 4.0), in LICENSE-docs.txt: the rest of README.md and rust/README.md,
-CONTRIBUTORS.md and inputs/PROVENANCE.md.
+(CC BY 4.0), in LICENSE-docs.txt: the rest of README.md, CONTRIBUTORS.md and
+inputs/PROVENANCE.md.
 
 LICENSE and LICENSE-docs.txt are the licences' own texts, unchanged.
 
-This repository is source-nl-wettelijke-rente, made from that template at
-commit 11c0c8c. These files were changed for it: README.md, CONTRIBUTORS.md,
-NOTICE, reader.conf, facts.json, cases.json, outline.json,
-.github/workflows/ci.yml and everything in inputs/. The folder python/ was
-removed.
+These files of the template were changed for this Source: README.md,
+CONTRIBUTORS.md, NOTICE, .gitignore and everything in inputs/. Source.toml and
+tests/cases.toml replace reader.conf, facts.json and cases.json. outline.json
+and the folders python/, rust/ and .github/ were removed, and Source.lock was
+added.
 
 The files in inputs/BWBR0047640/ and inputs/staatsblad/ come unchanged from
 the Dutch government. inputs/PROVENANCE.md says where from and on what terms.

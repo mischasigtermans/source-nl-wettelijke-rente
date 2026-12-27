@@ -1,0 +1,94 @@
+[package]
+name = "wettelijke-rente"
+version = "0.2.0"
+jurisdiction = "nl"
+language = "nl"
+register = "BWB"
+
+[rights]
+retain = "permitted"
+redistribute = "permitted"
+attribution = "permitted"
+
+[[rights.evidence]]
+statement = "Basis Wetten Bestand, Licentie: CC-0 (1.0)"
+source = "https://data.overheid.nl/dataset/basis-wetten-bestand"
+checked_on = "2026-12-26"
+
+[[rights.evidence]]
+statement = "Officiële bekendmakingen, waaronder het Staatsblad, Licentie: CC-0 (1.0)"
+source = "https://data.overheid.nl/dataset/officiele-bekendmakingen"
+checked_on = "2026-12-26"
+
+[reader]
+article_looks_like = ["9a"]
+
+# De XML van het Basiswettenbestand (toestand 2016-1), alleen wat BWBR0047640 gebruikt.
+# Geen 'edition': het bestand noemt alleen de dag, en het label van de uitgever is 2026-01-01_0. Een citaat met alleen de dag verwijst naar een andere editie.
+[reader.edition]
+format = "bwb_toestand"
+root = "toestand"
+work = "@bwb-id"
+path = "@bwb-ng-variabel-deel"
+article = { element = "artikel", in = ["wettekst"], number = ["kop/nr"] }
+other = "any"
+
+[reader.edition.status]
+attribute = "@status"
+current = ["goed"]
+not_yet_in_force = ["nogniet"]
+repealed = ["vervallen"]
+
+[reader.second]
+article = { element = "artikel", number = ["nr"] }
+
+[reader.second.status]
+attribute = "@status"
+current = ["goed"]
+not_yet_in_force = ["nogniet"]
+repealed = ["vervallen"]
+
+[reader.list]
+row = { element = "expression", in = ["work"] }
+work = "@label"
+edition = "@label"
+from = "metadata/datum_inwerkingtreding"
+until = "metadata/einddatum"
+file = "manifestation/item/@label"
+sha512 = "manifestation/metadata/hashcode"
+other = "any"
+
+[[works]]
+work = "BWBR0047640"
+title = "Besluit vaststelling wettelijke rente"
+coverage = { from = "2025-01-01", until = "2026-12-17" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0047640/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/manifest.xml"
+generated_at = "2026-12-17T04:32:35.2360338+01:00"
+retrieved = "2026-12-26"
+
+[[works.editions]]
+edition = "2025-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2025-01-01", until = "2025-12-31" }
+shown = { from = "2025-01-01" }
+registered_at = "2025-01-01T08:33:43+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0047640/BWBR0047640_2025-01-01_0.xml"
+publisher_sha512 = "a2a140348444d46b5d8d945f85852ffd7ba716ab510b2d631243b95b2bf46c955844bb7b089bf915fe0e8622b2fef1acfe36583b77852da1106c6674823273a2"
+
+[[works.editions]]
+edition = "2026-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2026-01-01", until = "9999-12-31" }
+shown = { from = "2026-01-01" }
+registered_at = "2026-01-03T17:41:30+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0047640/BWBR0047640_2026-01-01_0.xml"
+publisher_sha512 = "6ed9fc331526112b345bd4291202547a79282fc05e3704a9bd543f65edebff5798049ecb90b3b28b91b3407d5c1b496ea67bb09aec72f9d6d9dc42f2cf7c14e9"
