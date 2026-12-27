@@ -13,10 +13,10 @@ inputs/PROVENANCE.md.
 LICENSE and LICENSE-docs.txt are the licences' own texts, unchanged.
 
 These files of the template were changed for this Source: README.md,
-CONTRIBUTORS.md, NOTICE, .gitignore and everything in inputs/. Source.toml and
-tests/cases.toml replace reader.conf, facts.json and cases.json. outline.json
-and the folders python/, rust/ and .github/ were removed, and Source.lock was
-added.
+CONTRIBUTORS.md, NOTICE, .gitignore, .gitattributes and everything in inputs/.
+Source.toml and tests/cases.toml replace reader.conf, facts.json and cases.json.
+outline.json and the folders python/, rust/ and .github/ were removed, and
+Source.lock was added.
 
 The files in inputs/BWBR0047640/ and inputs/staatsblad/ come unchanged from
 the Dutch government. inputs/PROVENANCE.md says where from and on what terms.

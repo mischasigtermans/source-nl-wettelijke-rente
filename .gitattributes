@@ -1,1 +1,4 @@
+# Git kan regeleinden wijzigen, en die tellen hier mee: in controlesommen, in de teksten van testgevallen en in de lock.
 inputs/** -text
+*.toml -text
+/Source.lock -text
