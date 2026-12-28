@@ -11,6 +11,18 @@ De twee zinnen over CC-0 die source-core onder "Rights" zet, geven weer wat de m
 
 ## Artikel 1, uit het Basiswettenbestand (BWB)
 
+`BWBR0047640/BWBR0047640_2023-01-01_0.xml`, artikel 1, element `al`:
+
+> De wettelijke rente als bedoeld in artikel 119 van boek 6 van het Burgerlijk Wetboek, wordt vastgesteld op vier procent per jaar.
+
+`BWBR0047640/BWBR0047640_2023-07-01_0.xml`, artikel 1, element `al`:
+
+> De wettelijke rente als bedoeld in artikel 119 van boek 6 van het Burgerlijk Wetboek, wordt vastgesteld op zes procent per jaar.
+
+`BWBR0047640/BWBR0047640_2024-01-01_0.xml`, artikel 1, element `al`:
+
+> De wettelijke rente als bedoeld in artikel 119 van boek 6 van het Burgerlijk Wetboek, wordt vastgesteld op zeven procent per jaar.
+
 `BWBR0047640/BWBR0047640_2025-01-01_0.xml`, artikel 1, element `al`:
 
 > De wettelijke rente als bedoeld in artikel 119 van boek 6 van het Burgerlijk Wetboek, wordt vastgesteld op zes procent per jaar.
@@ -33,7 +45,18 @@ De twee zinnen over CC-0 die source-core onder "Rights" zet, geven weer wat de m
 
 > Dit besluit treedt in werking met ingang van 1 januari 2027.
 
-De overgang van zes naar vier procent staat dus in het BWB en in het Staatsblad. De volledige zin van artikel 1 staat in dit pakket alleen in het BWB. Het BWB noemt Stb. 2024, 395 als bron van artikel 1 in de editie 2025, en Stb. 2022, 520 als bron van artikel 2 en 3. Die twee Staatsbladen zitten niet in dit pakket en zijn niet vergeleken.
+De overgang van zes naar vier procent per 2026 staat dus in het BWB en in het Staatsblad. De volledige zin van artikel 1 staat in dit pakket alleen in het BWB.
+
+Voor de eerdere edities noemt het BWB deze Staatsbladen als bron van artikel 1. De maker las hun pagina's op 28 december 2026 op zoek.officielebekendmakingen.nl. Percentage en ingangsdatum zijn daar gelijk aan die in het BWB. De pagina's zitten niet in dit pakket en de zinnen in de tabel zijn geen citaat.
+
+| Staatsblad | Uitgegeven | Artikel 1 wordt | Vanaf |
+| --- | --- | --- | --- |
+| Stb. 2022, 520 | 19 december 2022 | vier procent | 1 januari 2023 |
+| Stb. 2023, 235 | 30 juni 2023 | zes procent, was vier | 1 juli 2023 |
+| Stb. 2023, 484 | 22 december 2023 | zeven procent, was zes | 1 januari 2024 |
+| Stb. 2024, 395 | 12 december 2024 | zes procent, was zeven | 1 januari 2025 |
+
+Stb. 2022, 520 is ook de bron van artikel 2 en 3.
 
 Dat `staatsblad/stb-2026-447.xml` nummer 447 van het Staatsblad van 2026 is, volgt uit het downloadadres en uit een verwijzing van de uitgever in het bestand. Die verwijzing, `OVERHEIDop.externMetadataRecord`, bevat `stb-2026-447` in haar adres. Een apart veld met jaargang en nummer zit niet in dit pakket.
 
@@ -43,17 +66,19 @@ De lezer gebruikt de Staatsbladen niet voor antwoorden. Source-core controleert 
 
 De lezer zoekt elk `artikel` binnen `wettekst` en geeft daarvan `kop` tot en met `al` terug. Dit zijn de plaatsen in bytes:
 
-| Artikel | Editie 2025 | Editie 2026 |
-| --- | --- | --- |
-| 1 | 5300 tot 5639 | 5300 tot 5640 |
-| 2 | 7089 tot 7345 | 7090 tot 7346 |
-| 3 | 8807 tot 8955 | 8808 tot 8956 |
+| Editie | Artikel 1 | Artikel 2 | Artikel 3 |
+| --- | --- | --- | --- |
+| 2023-01-01_0 | 5306 tot 5646 | 7108 tot 7364 | 8826 tot 8974 |
+| 2023-07-01_0 | 5300 tot 5639 | 7089 tot 7345 | 8807 tot 8955 |
+| 2024-01-01_0 | 5300 tot 5641 | 7091 tot 7347 | 8809 tot 8957 |
+| 2025-01-01_0 | 5300 tot 5639 | 7089 tot 7345 | 8807 tot 8955 |
+| 2026-01-01_0 | 5300 tot 5640 | 7090 tot 7346 | 8808 tot 8956 |
 
 - De woorden van een artikel staan in `kop/label`, `kop/nr` en `al`, met de tekst van een `extref` binnen `al`.
 - Na `al` volgt in elk artikel een element `meta-data`, met gegevens van de uitgever over bron, datums en verwijzingen. Het staat ongewijzigd in het bestand, maar valt buiten de plaatsen hierboven.
 - De opmaak binnen `kop` en `al` komt wel mee. Attributen, zoals de verwijzing in een `extref`, zijn geen woorden van het artikel.
 
-Een programma las in beide edities alle elementen binnen `wettekst`. Buiten `meta-data` vond het alleen de elementen hierboven. Het vond geen noten, redactionele elementen, HTML, als tekst geschreven opmaak, CDATA of XML-commentaar.
+Een programma las in alle vijf edities alle elementen binnen `wettekst`. Buiten `meta-data` vond het alleen de elementen hierboven. Het vond geen noten, redactionele elementen, HTML, als tekst geschreven opmaak, CDATA of XML-commentaar.
 
 De titel "Besluit vaststelling wettelijke rente" in `Dataset.toml` komt uit `citeertitel`. De uitgever markeert die als `redactioneel`. Het opschrift van het besluit is:
 
@@ -67,10 +92,10 @@ Over het Staatsblad zegt de uitgever op https://zoek.officielebekendmakingen.nl/
 
 Dit pakket bevat de XML van die twee Staatsbladen, niet de pdf's of de pagina's.
 
-De twee editiebestanden van het BWB zijn geconsolideerde tekst. Daarom staat bij beide edities in `Dataset.toml` `publication_status = "consolidation"`. De bestanden noemen dat woord zelf niet. De maker leidt het af uit deze gegevens:
+De vijf editiebestanden van het BWB zijn geconsolideerde tekst. Daarom staat bij elke editie in `Dataset.toml` `publication_status = "consolidation"`. De bestanden noemen dat woord zelf niet. De maker leidt het af uit deze gegevens:
 
 - https://standaarden.overheid.nl/bwb omschrijft een toestand als de tekst van de geconsolideerde regelgeving, met het schema `toestand_2016-1.xsd`. De uitgever stelt de inhoud van het BWB redactioneel samen.
-- Beide bestanden hebben `toestand` als buitenste element. Dat noemt hetzelfde schema, het nummer BWBR0047640 en de ingangsdatum van de editie.
+- Alle vijf hebben `toestand` als buitenste element. Dat noemt hetzelfde schema, het nummer BWBR0047640 en de ingangsdatum van de editie.
 - `manifest.xml` van de uitgever koppelt elk bestand met een SHA-512 aan zijn editie.
 
 De tekst uit het BWB is geen officiële bekendmaking. Dat zegt de uitgever op https://overheid.nl/help/wet-en-regelgeving/inhoud-actualiteit-volledigheid-en-betrouwbaarheid.

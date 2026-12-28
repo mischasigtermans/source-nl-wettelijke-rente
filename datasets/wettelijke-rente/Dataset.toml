@@ -2,18 +2,54 @@ generate_provenance = true
 
 [package]
 name = "wettelijke-rente"
-version = "0.2.1"
+version = "0.3.0"
 
 [[works]]
 work = "BWBR0047640"
 title = "Besluit vaststelling wettelijke rente"
-coverage = { from = "2025-01-01", until = "2026-12-17" }
+coverage = { from = "2023-01-01", until = "2026-12-17" }
 
 [works.publisher_manifest]
 path = "inputs/BWBR0047640/manifest.xml"
 url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/manifest.xml"
 generated_at = "2026-12-17T04:32:35.2360338+01:00"
 retrieved = "2026-12-26"
+
+[[works.editions]]
+edition = "2023-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2023-01-01", until = "2023-06-30" }
+shown = { from = "2023-01-01" }
+registered_at = "2023-01-01T08:30:05+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0047640/BWBR0047640_2023-01-01_0.xml"
+publisher_sha512 = "ad5947dbfe7ca0c1ac573d1171260aa0f929869897e958a07344048040eef3a84e118cf64db7b1d58025ca5f0ddbf6d51e31df2bdaeae5600d7a6d8a8c10997f"
+
+[[works.editions]]
+edition = "2023-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2023-07-01", until = "2023-12-31" }
+shown = { from = "2023-07-01" }
+registered_at = "2023-07-01T06:48:58+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0047640/BWBR0047640_2023-07-01_0.xml"
+publisher_sha512 = "17b785daa3c231f4cc28baa910d8e2e4675c42405d3ee406ab0e4189aed0be378f79d4c63f0dee3a6e524f257bb1f4beef4a8d29de462e68d664afc805a98ba8"
+
+[[works.editions]]
+edition = "2024-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-01-01", until = "2024-12-31" }
+shown = { from = "2024-01-01" }
+registered_at = "2024-01-01T07:49:30+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0047640/BWBR0047640_2024-01-01_0.xml"
+publisher_sha512 = "0dd486fb3c03ffd7241fc91adb32dc1a739606456db4cd293b962cb64460340ca6a2e3c800e4cd2fca3f7b2d86299ba6d8cf0df6519ffdf3ba6b6804bf4475f7"
 
 [[works.editions]]
 edition = "2025-01-01_0"

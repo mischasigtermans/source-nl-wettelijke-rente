@@ -1,4 +1,25 @@
 [[files]]
+path = "inputs/BWBR0047640/BWBR0047640_2023-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/2023-01-01_0/xml/BWBR0047640_2023-01-01_0.xml"
+retrieved_at = "2026-12-28T19:15:04Z"
+bytes = 13286
+sha256 = "a3fa687f9b3aaa94ae90d52254691b9cc58721a6e7eefaee28cc7de2acbbe014"
+
+[[files]]
+path = "inputs/BWBR0047640/BWBR0047640_2023-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/2023-07-01_0/xml/BWBR0047640_2023-07-01_0.xml"
+retrieved_at = "2026-12-28T19:15:05Z"
+bytes = 13267
+sha256 = "f58dd16015c46b2e69921cae965e3820dfd30d7630f08a7cb7f0487592a45a54"
+
+[[files]]
+path = "inputs/BWBR0047640/BWBR0047640_2024-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/2024-01-01_0/xml/BWBR0047640_2024-01-01_0.xml"
+retrieved_at = "2026-12-28T19:15:05Z"
+bytes = 13269
+sha256 = "82fe180a7e8604d06605d84ad71777ca85d298014be21887f35c0dfcf85a7085"
+
+[[files]]
 path = "inputs/BWBR0047640/BWBR0047640_2025-01-01_0.xml"
 url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0047640/2025-01-01_0/xml/BWBR0047640_2025-01-01_0.xml"
 retrieved_at = "2026-12-26T15:06:21Z"

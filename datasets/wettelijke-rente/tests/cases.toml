@@ -2,11 +2,113 @@
 title = "De dag voor de dekking"
 work = "BWBR0047640"
 article = "1"
-as_of = "2024-12-31"
+as_of = "2022-12-31"
 outcome = "outside_coverage"
 
 [[cases]]
-title = "Eerste dag van de dekking en van de editie 2025"
+title = "Eerste dag van de dekking en van de editie januari 2023"
+work = "BWBR0047640"
+article = "1"
+as_of = "2023-01-01"
+outcome = "found"
+edition = "2023-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op vier procent per jaar.</al>'''
+start = 5306
+end = 5646
+status = "current"
+
+[[cases]]
+title = "Laatste dag van de editie januari 2023, na de uitgifte van Stb. 2023, 235"
+work = "BWBR0047640"
+article = "1"
+as_of = "2023-06-30"
+outcome = "found"
+edition = "2023-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op vier procent per jaar.</al>'''
+start = 5306
+end = 5646
+status = "current"
+
+[[cases]]
+title = "Eerste dag van de editie juli 2023"
+work = "BWBR0047640"
+article = "1"
+as_of = "2023-07-01"
+outcome = "found"
+edition = "2023-07-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op zes procent per jaar.</al>'''
+start = 5300
+end = 5639
+status = "current"
+
+[[cases]]
+title = "Laatste dag van de editie juli 2023"
+work = "BWBR0047640"
+article = "1"
+as_of = "2023-12-31"
+outcome = "found"
+edition = "2023-07-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op zes procent per jaar.</al>'''
+start = 5300
+end = 5639
+status = "current"
+
+[[cases]]
+title = "Eerste dag van de editie 2024"
+work = "BWBR0047640"
+article = "1"
+as_of = "2024-01-01"
+outcome = "found"
+edition = "2024-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op zeven procent per jaar.</al>'''
+start = 5300
+end = 5641
+status = "current"
+
+[[cases]]
+title = "Laatste dag van de editie 2024"
+work = "BWBR0047640"
+article = "1"
+as_of = "2024-12-31"
+outcome = "found"
+edition = "2024-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op zeven procent per jaar.</al>'''
+start = 5300
+end = 5641
+status = "current"
+
+[[cases]]
+title = "Eerste dag van de editie 2025"
 work = "BWBR0047640"
 article = "1"
 as_of = "2025-01-01"

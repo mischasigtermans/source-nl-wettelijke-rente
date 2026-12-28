@@ -1,6 +1,6 @@
 # source-nl-wettelijke-rente
 
-Een historische Source voor [Checkable Law](https://github.com/checkablelaw): de tekst van artikel 1 van het Besluit vaststelling wettelijke rente (BWBR0047640), zoals die gold van **1 januari 2025 tot en met 17 december 2026**.
+Een historische Source voor [Checkable Law](https://github.com/checkablelaw): de tekst van artikel 1 van het Besluit vaststelling wettelijke rente (BWBR0047640), zoals die gold van **1 januari 2023 tot en met 17 december 2026**.
 
 Dit is geen bron voor de actuele rente. Voor elke dag buiten die periode geeft de Source geen tekst, maar `outside_coverage`. Niemand heeft de antwoorden onafhankelijk beoordeeld.
 
@@ -10,6 +10,9 @@ Het gaat om de wettelijke rente van artikel 6:119 BW. De rente voor handelstrans
 
 | Dag | Artikel 1 |
 | --- | --- |
+| 1 januari tot en met 30 juni 2023 | "vier procent per jaar", editie 2023-01-01_0 |
+| 1 juli tot en met 31 december 2023 | "zes procent per jaar", editie 2023-07-01_0 |
+| 1 januari tot en met 31 december 2024 | "zeven procent per jaar", editie 2024-01-01_0 |
 | 1 januari tot en met 31 december 2025 | "zes procent per jaar", editie 2025-01-01_0 |
 | 1 januari tot en met 17 december 2026 | "vier procent per jaar", editie 2026-01-01_0 |
 | Elke andere dag | `outside_coverage` |
