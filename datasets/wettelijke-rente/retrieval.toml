@@ -27,13 +27,6 @@ bytes = 10392
 sha256 = "ef5d4d16a76cc684e105658dbd6f143cda3714b2a4ad29747f2832f4aed930b9"
 
 [[files]]
-path = "inputs/staatsblad/stb-2026-447-metadata.xml"
-url = "https://zoek.officielebekendmakingen.nl/stb-2026-447/metadata.xml"
-retrieved_at = "2026-12-26T15:06:21Z"
-bytes = 2021
-sha256 = "3573bc10ae8c625c9a444eb44743ec4ad3285d370051300f7445cb6338104ce7"
-
-[[files]]
 path = "inputs/staatsblad/stb-2026-447.xml"
 url = "https://zoek.officielebekendmakingen.nl/stb-2026-447.xml"
 retrieved_at = "2026-12-26T15:06:21Z"

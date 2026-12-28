@@ -1,0 +1,105 @@
+[[cases]]
+title = "De dag voor de dekking"
+work = "BWBR0047640"
+article = "1"
+as_of = "2024-12-31"
+outcome = "outside_coverage"
+
+[[cases]]
+title = "Eerste dag van de dekking en van de editie 2025"
+work = "BWBR0047640"
+article = "1"
+as_of = "2025-01-01"
+outcome = "found"
+edition = "2025-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op zes procent per jaar.</al>'''
+start = 5300
+end = 5639
+status = "current"
+
+[[cases]]
+title = "Laatste dag van de editie 2025"
+work = "BWBR0047640"
+article = "1"
+as_of = "2025-12-31"
+outcome = "found"
+edition = "2025-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op zes procent per jaar.</al>'''
+start = 5300
+end = 5639
+status = "current"
+
+[[cases]]
+title = "Eerste dag van de editie 2026"
+work = "BWBR0047640"
+article = "1"
+as_of = "2026-01-01"
+outcome = "found"
+edition = "2026-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op vier procent per jaar.</al>'''
+start = 5300
+end = 5640
+status = "current"
+
+[[cases]]
+title = "Uitgifte van Stb. 2026, 447: de editie 2026 geldt nog"
+work = "BWBR0047640"
+article = "1"
+as_of = "2026-12-10"
+outcome = "found"
+edition = "2026-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op vier procent per jaar.</al>'''
+start = 5300
+end = 5640
+status = "current"
+
+[[cases]]
+title = "Laatste dag waarover de lijst van de uitgever iets zegt"
+work = "BWBR0047640"
+article = "1"
+as_of = "2026-12-17"
+outcome = "found"
+edition = "2026-01-01_0"
+text = '''
+<kop>
+    <label>Artikel</label>
+    <nr status="officieel">1</nr>
+  </kop>
+  <al>De wettelijke rente als bedoeld in <extref doc="jci1.3:c:BWBR0005289&amp;artikel=119" label-id="2906814" verwijzing-id="3203914" bwb-id="BWBR0005289">artikel 119 van boek 6 van het Burgerlijk Wetboek</extref>, wordt vastgesteld op vier procent per jaar.</al>'''
+start = 5300
+end = 5640
+status = "current"
+
+[[cases]]
+title = "De dag na de lijst van de uitgever"
+work = "BWBR0047640"
+article = "1"
+as_of = "2026-12-18"
+outcome = "outside_coverage"
+
+[[cases]]
+title = "Ingangsdatum van Stb. 2026, 447: het BWB heeft nog geen editie 2027"
+work = "BWBR0047640"
+article = "1"
+as_of = "2027-01-01"
+outcome = "outside_coverage"
