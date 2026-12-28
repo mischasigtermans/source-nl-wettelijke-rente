@@ -2,7 +2,7 @@ generate_provenance = true
 
 [package]
 name = "wettelijke-rente"
-version = "0.3.0"
+version = "0.3.1"
 
 [[works]]
 work = "BWBR0047640"

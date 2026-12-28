@@ -50,6 +50,6 @@ sha256 = "ef5d4d16a76cc684e105658dbd6f143cda3714b2a4ad29747f2832f4aed930b9"
 [[files]]
 path = "inputs/staatsblad/stb-2026-447.xml"
 url = "https://zoek.officielebekendmakingen.nl/stb-2026-447.xml"
-retrieved_at = "2026-12-26T15:06:21Z"
+retrieved_at = "2026-12-26T15:06:24Z"
 bytes = 7420
 sha256 = "baf22fd7802c2c98772ee0476615babb358689740c2a45c294133d99694a3ddd"

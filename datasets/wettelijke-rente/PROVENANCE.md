@@ -47,7 +47,7 @@ De twee zinnen over CC-0 die source-core onder "Rights" zet, geven weer wat de m
 
 De overgang van zes naar vier procent per 2026 staat dus in het BWB en in het Staatsblad. De volledige zin van artikel 1 staat in dit pakket alleen in het BWB.
 
-Voor de eerdere edities noemt het BWB deze Staatsbladen als bron van artikel 1. De maker las hun pagina's op 28 december 2026 op zoek.officielebekendmakingen.nl. Percentage en ingangsdatum zijn daar gelijk aan die in het BWB. De pagina's zitten niet in dit pakket en de zinnen in de tabel zijn geen citaat.
+Voor de eerdere edities noemt het BWB deze Staatsbladen als bron van artikel 1. De zinnen in de tabel zijn geen citaat.
 
 | Staatsblad | Uitgegeven | Artikel 1 wordt | Vanaf |
 | --- | --- | --- | --- |
@@ -56,7 +56,30 @@ Voor de eerdere edities noemt het BWB deze Staatsbladen als bron van artikel 1. 
 | Stb. 2023, 484 | 22 december 2023 | zeven procent, was zes | 1 januari 2024 |
 | Stb. 2024, 395 | 12 december 2024 | zes procent, was zeven | 1 januari 2025 |
 
-Stb. 2022, 520 is ook de bron van artikel 2 en 3.
+Stb. 2022, 520 is volgens het BWB ook de bron van artikel 2 en 3.
+
+### Hoe de maker deze vier Staatsbladen las
+
+In versie 0.3.0 stond hier dat de maker de pagina's van alle vier had gelezen. Dat klopte niet voor Stb. 2022, 520. Voor die versie las hij op 28 december 2026:
+
+- Stb. 2022, 520: alleen besluittekst in een zoekresultaat. De pagina zelf opende hij niet.
+- Stb. 2023, 235: de volledige pagina.
+- Stb. 2023, 484 en Stb. 2024, 395: fragmenten van de pagina, met daarin de wijziging en de ingangsdatum.
+
+Na het uitbrengen van 0.3.0 controleerde de maker alle vier opnieuw, op 28 december 2026 om 20:28 uur UTC. Hij haalde deze XML-bestanden rechtstreeks op:
+
+| Staatsblad | Adres | SHA-256 |
+| --- | --- | --- |
+| Stb. 2022, 520 | https://repository.overheid.nl/frbr/officielepublicaties/stb/2022/stb-2022-520/1/xml/stb-2022-520.xml | `23adad914a36d6161cdceb96035a252cb2bbc9eac55e7576f7389d437542d3c5` |
+| Stb. 2023, 235 | https://repository.overheid.nl/frbr/officielepublicaties/stb/2023/stb-2023-235/1/xml/stb-2023-235.xml | `0f8e22df1d09045aa2174be51da8218359e6adb0fbd0c9bd719478823a7f75f2` |
+| Stb. 2023, 484 | https://repository.overheid.nl/frbr/officielepublicaties/stb/2023/stb-2023-484/1/xml/stb-2023-484.xml | `11c66d03c812c566ed00bced5f1060bdb13faac1710291e01c4b25d7d9a53ce3` |
+| Stb. 2024, 395 | https://repository.overheid.nl/frbr/officielepublicaties/stb/2024/stb-2024-395/1/xml/stb-2024-395.xml | `01a5621575986890cb8c7d0b34d33893fefcb54696ce35e7e357371e267ef8d5` |
+
+Hij las ook de volledige pagina's op zoek.officielebekendmakingen.nl, via een dienst die een pagina als tekst teruggeeft. In de XML en op de pagina's staan het nieuwe percentage, de ingangsdatum en de dag van uitgifte uit de tabel. In de drie wijzigingsbesluiten staat ook het oude percentage. Nieuw percentage en ingangsdatum zijn gelijk aan die in de BWB-editie van dezelfde dag.
+
+De controle ging over artikel 1 en de ingangsdatum, niet over artikel 2 en 3. De pdf's las de maker niet. De bestanden en pagina's van deze vier Staatsbladen zitten niet in dit pakket.
+
+### De Staatsbladen in dit pakket
 
 Dat `staatsblad/stb-2026-447.xml` nummer 447 van het Staatsblad van 2026 is, volgt uit het downloadadres en uit een verwijzing van de uitgever in het bestand. Die verwijzing, `OVERHEIDop.externMetadataRecord`, bevat `stb-2026-447` in haar adres. Een apart veld met jaargang en nummer zit niet in dit pakket.
 
